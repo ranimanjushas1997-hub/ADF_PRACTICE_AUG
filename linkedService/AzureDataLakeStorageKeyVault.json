@@ -1,0 +1,20 @@
+{
+	"name": "AzureDataLakeStorageKeyVault",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://practice1devcus001.dfs.core.windows.net/",
+			"accountKey": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "AzureKeyVault1",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "storage",
+				"secretVersion": "841827424b7f41ad8f713040c40e7b3e"
+			}
+		}
+	}
+}
