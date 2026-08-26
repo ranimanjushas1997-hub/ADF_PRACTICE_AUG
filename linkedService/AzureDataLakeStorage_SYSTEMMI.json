@@ -1,0 +1,11 @@
+{
+	"name": "AzureDataLakeStorage_SYSTEMMI",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://practice1devcus001.dfs.core.windows.net/"
+		}
+	}
+}

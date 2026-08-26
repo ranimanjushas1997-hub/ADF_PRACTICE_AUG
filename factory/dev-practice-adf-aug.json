@@ -1,0 +1,21 @@
+{
+	"name": "dev-practice-adf-aug",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned,UserAssigned",
+		"principalId": "5fde1ca2-63af-4f38-9154-8d2d0245881f",
+		"tenantId": "65e2777e-8e85-45c3-b951-8b19fef15bf5",
+		"userAssignedIdentities": {
+			"/subscriptions/e1a3df14-a719-4b0e-9701-b9bbde509c95/resourcegroups/rg-dev-cus-001/providers/Microsoft.ManagedIdentity/userAssignedIdentities/practiceMI": {
+				"clientId": "8a264b76-b86b-4d72-b98e-186d0fdb2a03",
+				"principalId": "fb50a1a5-3a9e-4ef8-acd1-02d894ac69d3"
+			}
+		}
+	}
+}
