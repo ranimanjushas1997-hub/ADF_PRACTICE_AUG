@@ -1,0 +1,112 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "dev-practice-adf-aug"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'AzureDataLakeStorage1'"
+		},
+		"AzureDataLakeStorageSP_servicePrincipalCredential": {
+			"type": "secureString",
+			"metadata": "Secure string for 'servicePrincipalCredential' of 'AzureDataLakeStorageSP'"
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageKeyVault_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageSP_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageSP_properties_typeProperties_tenant": {
+			"type": "string",
+			"defaultValue": "65e2777e-8e85-45c3-b951-8b19fef15bf5"
+		},
+		"AzureDataLakeStorageSP_properties_typeProperties_servicePrincipalId": {
+			"type": "string",
+			"defaultValue": "9219ea1e-542b-4506-9033-2830da9b8a6b"
+		},
+		"AzureDataLakeStorage_SYSTEMMI_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://KEYPRACTICE.vault.azure.net/"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "dev-practice-adf-aug_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"AzureDataLakeStorage1_accountKey": {
+						"value": "[parameters('AzureDataLakeStorage1_accountKey')]"
+					},
+					"AzureDataLakeStorageSP_servicePrincipalCredential": {
+						"value": "[parameters('AzureDataLakeStorageSP_servicePrincipalCredential')]"
+					},
+					"AzureDataLakeStorage1_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage1_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorageSP_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorageSP_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorageSP_properties_typeProperties_tenant": {
+						"value": "[parameters('AzureDataLakeStorageSP_properties_typeProperties_tenant')]"
+					},
+					"AzureDataLakeStorageSP_properties_typeProperties_servicePrincipalId": {
+						"value": "[parameters('AzureDataLakeStorageSP_properties_typeProperties_servicePrincipalId')]"
+					},
+					"AzureDataLakeStorage_SYSTEMMI_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage_SYSTEMMI_properties_typeProperties_url')]"
+					},
+					"AzureKeyVault1_properties_typeProperties_baseUrl": {
+						"value": "[parameters('AzureKeyVault1_properties_typeProperties_baseUrl')]"
+					},
+					"AzureDataLakeStorage2_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorage2_properties_typeProperties_url')]"
+					},
+					"AzureDataLakeStorageKeyVault_properties_typeProperties_url": {
+						"value": "[parameters('AzureDataLakeStorageKeyVault_properties_typeProperties_url')]"
+					}
+				}
+			},
+			"dependsOn": []
+		}
+	]
+}

@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "dev-practice-adf-aug"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDataLakeStorageSP_servicePrincipalCredential": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorage2_properties_typeProperties_url": {
+			"value": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageKeyVault_properties_typeProperties_url": {
+			"value": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageSP_properties_typeProperties_url": {
+			"value": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureDataLakeStorageSP_properties_typeProperties_tenant": {
+			"value": "65e2777e-8e85-45c3-b951-8b19fef15bf5"
+		},
+		"AzureDataLakeStorageSP_properties_typeProperties_servicePrincipalId": {
+			"value": "9219ea1e-542b-4506-9033-2830da9b8a6b"
+		},
+		"AzureDataLakeStorage_SYSTEMMI_properties_typeProperties_url": {
+			"value": "https://practice1devcus001.dfs.core.windows.net/"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://KEYPRACTICE.vault.azure.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
