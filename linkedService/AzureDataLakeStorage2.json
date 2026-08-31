@@ -5,9 +5,9 @@
 		"annotations": [],
 		"type": "AzureBlobFS",
 		"typeProperties": {
-			"url": "https://practice1devcus001.dfs.core.windows.net/",
+			"url": "https://siddeshdev.dfs.core.windows.net/",
 			"credential": {
-				"referenceName": "credentialMI",
+				"referenceName": "credential1MI",
 				"type": "CredentialReference"
 			}
 		}

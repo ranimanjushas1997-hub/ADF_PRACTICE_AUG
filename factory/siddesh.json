@@ -1,0 +1,21 @@
+{
+	"name": "siddesh",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned,UserAssigned",
+		"principalId": "b89625fb-3a59-4013-a967-3bf12b96214a",
+		"tenantId": "65e2777e-8e85-45c3-b951-8b19fef15bf5",
+		"userAssignedIdentities": {
+			"/subscriptions/e1a3df14-a719-4b0e-9701-b9bbde509c95/resourcegroups/rg-siddesh/providers/Microsoft.ManagedIdentity/userAssignedIdentities/siddeshMI": {
+				"clientId": "3b865806-3b82-4056-924a-11a14b43e637",
+				"principalId": "d72a6cd1-1296-4fe6-98d9-0aff03b81f37"
+			}
+		}
+	}
+}
